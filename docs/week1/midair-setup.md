@@ -127,7 +127,7 @@ indices. Investigate any endpoint message when choosing the replay window.
 
 ## Check Docker can read the same files
 
-With the [OpenVINS image built](openvins-docker.md), use the absolute paths in
+With the [OpenVINS setup complete](openvins-setup.md), use the absolute paths in
 `dataset_dir` and `records` from the previous steps. The container checks
 that the HDF5 file is readable through the read-only mount.
 
@@ -142,8 +142,8 @@ docker run --rm --network none --user "$(id -u):$(id -g)" \
 
 ## Use the prepared data in the course
 
-Start with the [Week 1 inspection](syllabus.md#2-inspect-mid-air). Use the
+Start with the [Week 1 inspection](../syllabus.md#2-inspect-mid-air). Use the
 camera paths and measured accelerometer and gyroscope streams for the later
-[Week 6 replay](syllabus.md#week-6). Run each camera mount separately with the
+[Week 6 replay](../syllabus.md#week-6). Run each camera mount separately with the
 same measured IMU stream. Keep `groundtruth/velocity` for the
-[evaluation protocol](roadmap.md#comparison-protocol).
+[evaluation protocol](../roadmap.md).

@@ -25,7 +25,7 @@
 
 ### 1. Run OpenVINS
 
-1. Follow the [Docker build guide](openvins-docker.md) to compile the pinned
+1. Follow the [OpenVINS setup guide](week1/openvins-setup.md) to compile the pinned
    OpenVINS revision in Release mode with `ENABLE_ROS=OFF`. Record dependencies,
    compiler, revision and build commands.
 2. Run `run_simulation`. Find where simulated features enter the estimator.
@@ -36,7 +36,7 @@
 
 ### 2. Inspect Mid-Air
 
-Follow the [Mid-Air setup guide](midair-setup.md) before inspecting the flight.
+Follow the [Mid-Air setup guide](week1/midair-setup.md) before inspecting the flight.
 
 1. Inspect the trajectory's HDF5 groups, shapes, types and attributes. Decode the
    two camera image lists, resolve paths and flag missing files.
@@ -187,7 +187,7 @@ percentiles on comparable samples.
    moving interval. Detect weak alignment and exclude the interval from scoring.
 2. Interpolate reference to valid state times, pair common valid image epochs
    and measure full-recording coverage. Compute the error metrics in the
-   [capstone](roadmap.md#capstone).
+   [capstone roadmap](roadmap.md).
 3. Test perfect estimates, missing rows, a 90° yaw offset, inverted vertical
    sign and doubled scale. Plot component traces, horizontal speed and
    vector error on one time axis.

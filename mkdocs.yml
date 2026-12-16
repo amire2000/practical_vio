@@ -34,6 +34,8 @@ nav:
   - week 1: 
     - week: week1/index.md
     - OpenVINS setup: week1/openvins-setup.md
+    - TMU setup: week1/tmu-setup.md
+    - TUM VI adapter: week1/tmu-adapter.md
     - Mid-Air setup: week1/midair-setup.md
   - week 2: 
     - week: week2/index.md
