@@ -1,3 +1,10 @@
+---
+tags:
+  - course
+  - visual-inertial odometry
+  - OpenVINS
+---
+
 # practical vio
 
 Learn to estimate drone velocity with **one camera and one six-axis IMU** using

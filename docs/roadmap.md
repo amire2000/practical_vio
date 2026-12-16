@@ -1,3 +1,10 @@
+---
+tags:
+  - course
+  - roadmap
+  - evaluation
+---
+
 # Roadmap
 
 Compare the two camera mounts on the same Mid-Air flights. Estimate the velocity
@@ -30,3 +37,4 @@ measured IMU stream.
 | [Mid-Air dataset](https://midair.ulg.ac.be/download.html) | Main practical dataset |
 | [Mid-Air sensor specifications](https://midair.ulg.ac.be/tech_specs.html) | Calibration |
 | [OpenVINS calibration guide](https://docs.openvins.com/gs-calibration.html) | Real sensor preparation |
+# Roadmap

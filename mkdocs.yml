@@ -1,9 +1,15 @@
 site_name: practical_vio
 site_description: A practical course in drone velocity estimation with OpenVINS and Mid-Air
+site_url: https://amire2000.github.io/practical_vio/
+repo_url: https://github.com/amire2000/practical_vio
+repo_name: amire2000/practical_vio
 theme:
   name: material
   features:
     - content.code.copy
+plugins:
+  - search
+  - tags
 extra_javascript:
   - javascripts/sidebar-toggles.js
   - javascripts/quiz.js
@@ -29,6 +35,8 @@ markdown_extensions:
           format: !!python/name:pymdownx.superfences.fence_code_format
 nav:
   - Home: index.md
+  - About: about.md
+  - Tags: tags.md
   - Roadmap: roadmap.md
   - Syllabus: syllabus.md
   - week 1: 

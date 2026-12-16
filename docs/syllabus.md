@@ -1,3 +1,9 @@
+---
+tags:
+  - course
+  - syllabus
+---
+
 # Syllabus
 
 | Week | Module | Main subject | Practical exercise | Math level |
@@ -230,3 +236,4 @@ latency and throughput.
    Use an independent synchronized motion reference to assess velocity error.
 
 *Based on OpenVINS Codex Handoff, pp. 1–12.*
+# Syllabus
