@@ -1,0 +1,51 @@
+site_name: practical_vio
+site_description: A practical course in drone velocity estimation with OpenVINS and Mid-Air
+theme:
+  name: material
+  features:
+    - content.code.copy
+extra_javascript:
+  - javascripts/sidebar-toggles.js
+  - javascripts/quiz.js
+  - javascripts/mermaid.mjs
+  - javascripts/mathjax.js
+  - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
+extra_css:
+  - stylesheets/quiz.css
+  - stylesheets/mermaid.css
+  - stylesheets/course.css
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.snippets:
+      base_path:
+        - .
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+nav:
+  - Home: index.md
+  - Roadmap: roadmap.md
+  - Syllabus: syllabus.md
+  - week 1: 
+    - week: week1/index.md
+    - OpenVINS setup: week1/openvins-setup.md
+    - Mid-Air setup: week1/midair-setup.md
+  - week 2: 
+    - week: week2/index.md
+  - week 3: 
+    - week: week3/index.md
+  - week 4: 
+    - week: week4/index.md
+  - week 5: 
+    - week: week5/index.md
+  - week 6: 
+    - week: week6/index.md
+  - week 7: 
+    - week: week7/index.md
+  - week 8: 
+    - week: week8/index.md

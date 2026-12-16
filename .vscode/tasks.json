@@ -1,0 +1,36 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "MkDocs: build",
+      "type": "shell",
+      "command": "uv run mkdocs build --strict",
+      "group": "build",
+      "icon": {
+        "id": "tools",
+        "color": "terminal.ansiBlue"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "MkDocs: serve",
+      "type": "shell",
+      "command": "uv run mkdocs serve --dev-addr 127.0.0.1:${input:mkdocsPort}",
+      "isBackground": true,
+      "icon": {
+        "id": "play",
+        "color": "terminal.ansiGreen"
+      },
+      "problemMatcher": []
+    }
+  ],
+  "inputs": [
+    {
+      "id": "mkdocsPort",
+      "type": "pickString",
+      "description": "Select the MkDocs development server port",
+      "options": ["8000", "9000", "10000"],
+      "default": "8000"
+    }
+  ]
+}
