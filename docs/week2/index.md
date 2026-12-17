@@ -1,7 +1,5 @@
 # Week 2 — Coordinate systems and camera geometry
-## Module 03 — Coordinate frames
-
-![alt text](images/coordinate_frame.png)
+## Module 03 — [Coordinate frames](../modules/week2/coordinate-frames.md)
 
 Learn:
 
@@ -27,7 +25,7 @@ A vehicle moves forward at 3 m/s and changes its heading by 90 degrees. Plot the
 
 ---
 
-## Model 04 - Camera projection
+## Module 04 — Camera projection
 
 Learn how a 3D point becomes a 2D pixel.
 
@@ -41,10 +39,10 @@ $$
 
 | Variable | Meaning |
 |---|---|
-| \(X,Y,Z\) | Point in camera coordinates |
-| \(f_x,f_y\) | Focal length in pixels |
-| \(c_x,c_y\) | Principal point |
-| \(u,v\) | Image coordinates |
+| $X,Y,Z$ | Point in camera coordinates |
+| $f_x,f_y$ | Focal length in pixels |
+| $c_x,c_y$ | Principal point |
+| $u,v$ | Image coordinates |
 
 
 Exercises

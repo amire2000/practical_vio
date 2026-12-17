@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 275" role="img" aria-labelledby="title desc">
+  <title id="title">Optical axes as seen in a camera image</title>
+  <desc id="desc">Camera x points image-right, camera y points image-down, and camera z points into the scene. The forward mount looks toward the nose and the downward mount looks toward the ground.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 8 4 0 8Z" fill="#075985"/></marker>
+  </defs>
+  <rect width="720" height="275" rx="16" fill="#f3f7fc"/>
+  <g fill="#fff" stroke="#b1c6db" stroke-width="2">
+    <rect x="28" y="55" width="310" height="163" rx="8"/><rect x="382" y="55" width="310" height="163" rx="8"/>
+  </g>
+  <g stroke="#075985" stroke-width="3" marker-end="url(#arrow)">
+    <path d="M144 120H243"/><path d="M144 120V185"/>
+    <path d="M498 120H597"/><path d="M498 120V185"/>
+  </g>
+  <g fill="#17365d" font-family="sans-serif" font-size="18">
+    <text x="28" y="35" font-weight="bold">Forward-looking image</text>
+    <text x="382" y="35" font-weight="bold">Downward-looking image</text>
+    <text x="250" y="126">+x right</text><text x="153" y="191">+y down</text>
+    <text x="604" y="126">+x right</text><text x="507" y="191">+y down</text>
+    <text x="132" y="129" font-size="28">⊗</text><text x="486" y="129" font-size="28">⊗</text>
+    <text x="28" y="250">⊗ +z toward the nose</text>
+    <text x="382" y="250">⊗ +z toward the ground</text>
+  </g>
+</svg>

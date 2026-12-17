@@ -14,3 +14,6 @@
 - **Availability** — The fraction of scheduled image epochs with valid estimates,
   including startup in the denominator. Paired accuracy uses common valid
   image epochs and aligns reference to state time.
+- **Frame transform** — `R_A←B` expresses a vector from frame B in frame A.
+  The corresponding rigid transform also adds the position of B's origin
+  expressed in A when transforming a point.

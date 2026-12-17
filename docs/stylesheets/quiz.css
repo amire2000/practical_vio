@@ -9,3 +9,12 @@
 }
 
 .quiz-result { font-weight: 600; }
+
+.quiz-correct {
+  background-color: #dcfce7;
+  border: 1px solid #15803d;
+  border-radius: 0.2rem;
+  color: #14532d;
+}
+
+.quiz-result > div { font-weight: 400; }

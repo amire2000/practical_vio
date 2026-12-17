@@ -57,7 +57,7 @@ Follow the [Mid-Air setup guide](week1/midair-setup.md) before inspecting the fl
 **Work out where the camera points.** Use rotations and perspective division
 to verify both mounts.
 
-### 3. Separate coordinate frames
+### 3. [Separate coordinate frames](modules/week2/coordinate-frames.md)
 
 1. Draw the positive axes of each camera on its image using the sensor figure.
    Mark both the optical axis and the direction of image right.
